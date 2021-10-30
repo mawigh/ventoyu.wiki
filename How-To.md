@@ -1,7 +1,3 @@
-# How-To
-- [Install new images](#install-new-images)
-- [Install/Update Ventoy on your device](#install-or-update-ventoy)
-
 ## Install new images
 
 ```bash
