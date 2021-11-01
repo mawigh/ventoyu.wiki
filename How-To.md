@@ -10,7 +10,7 @@ sudo ventoyu install
 This function downloads the latest Ventoy release on GitHub and opens the installer.
 Just type:
 ```bash
-sudo ventoyu config [--device] --install [--gui]
+sudo ventoyu [--device] config install [--gui]
 ```
 If you do not want to use the graphical installer (`--gui`), specify a device (e.g. **/dev/sda**) with `--device`.
 
