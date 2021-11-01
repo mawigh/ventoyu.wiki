@@ -1,10 +1,9 @@
-If you want to use the Python Ventoy Interface class to talk to your Ventoy device, just import it in your script:
-
+## Import library
 ```python
 import ventoyl
 ```
 
-To set up an object, simple do:
+## Create an object
 
 ```python
 ventoy_dev = ventoyl.ventoyl()
@@ -14,6 +13,8 @@ if isinstance(iso_files, list):
         print(file);
 ```
 
+## Constructor
+
 The constructor accepts following parameter:
 
 ```python
@@ -22,7 +23,8 @@ ventoy_dev = ventoyl.ventoyl([String ventoy_device, Boolean debug])
 # debug: Enable debug mode to retrieve more information in output
 ```
 
-Following methods are available:
+
+## Available methods
 
 | Method | Purpose |
 | ------ | ------- |
