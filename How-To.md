@@ -11,7 +11,7 @@ With the option `-o` you can pass the short name of a configured operationg syst
 This function downloads the latest Ventoy release on GitHub and opens the installer.
 Just type:
 ```bash
-sudo ventoyu [--device] config install [--gui]
+sudo ventoyu [--device DEVICEPATH] config install [--gui]
 ```
 If you do not want to use the graphical installer (`--gui`), specify a device (e.g. **/dev/sda**) with `--device`.
 
