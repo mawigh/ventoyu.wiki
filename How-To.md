@@ -1,9 +1,10 @@
 ## Install new images
 
 ```bash
-sudo ventoyu install
+sudo ventoyu install [-o|--os short_name]
 ```
 **ventoyu** parses the config file to generate and return a list of installable versions.
+With the option `-o` you can pass the short name of a configured operationg system in the config file.
 
 ## Install or update Ventoy
 
