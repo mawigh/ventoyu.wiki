@@ -10,7 +10,7 @@ ventoy_dev = ventoyl.ventoyl()
 iso_files = ventoy_dev.getISOFiles()
 if isinstance(iso_files, list):
     for file in iso_files:
-        print(file);
+        print(file)
 ```
 
 ## Constructor
@@ -19,7 +19,7 @@ The constructor accepts following parameter:
 
 ```python
 ventoy_dev = ventoyl.ventoyl([String ventoy_device, Boolean debug])
-# ventoy_device: If ventoy_device is type None, the constructor runs the method find_ventoy_device()
+# ventoy_device: If ventoy_device is type None, the constructor runs the method findVentoyDevice()
 # debug: Enable debug mode to retrieve more information in output
 ```
 
