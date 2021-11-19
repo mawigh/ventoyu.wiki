@@ -31,3 +31,9 @@ sudo ventoyu add-url [--url URL]
 ```
 
 If you do not add `--url` you will be asked interactively.
+
+## Output the last n-lines of the ventoyl log file
+
+```bash
+sudo ventoyu lastlog [-l NLINES]
+```
