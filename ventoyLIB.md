@@ -35,7 +35,7 @@ ventoy_dev = ventoyl.ventoyl([String ventoy_device, Boolean debug])
 | `umountVentoyDevice()` | Umount the Ventoy device, if mounted |
 | `isVentoyMounted()` | Returns True if the Ventoy device is mounted, False otherwise |
 | `getVentoyMountDir()` |  Returns a String of the current mount point, if Ventoy device is mounted |
-| `getISOFiles()` | returns a list of found iso images on the device |
+| `getISOFiles()` | returns a list of found iso images on the device. If no ISO images can be found, this functions return an empty list |
 | `getVentoyConfig()` | returns a JSON load of the current Ventoy plugin configuration |
 | `getVentoylLogFile()` | Returns the path of the Ventoyl log file |
 | `deleteISO(String isofile_path)` | Deletes the specified iso file. Returns True if the file successfully deleted, otherwise False |
