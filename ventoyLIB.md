@@ -7,6 +7,11 @@ import ventoyl
 
 ```python
 ventoy_dev = ventoyl.ventoyl()
+```
+
+## Call a method
+
+```python
 iso_files = ventoy_dev.getISOFiles()
 if isinstance(iso_files, list):
     for file in iso_files:
