@@ -13,9 +13,8 @@ ventoy_dev = ventoyl.ventoyl()
 
 ```python
 iso_files = ventoy_dev.getISOFiles()
-if isinstance(iso_files, list):
-    for file in iso_files:
-        print(file)
+for file in iso_files:
+    print(file)
 ```
 
 ## Constructor
